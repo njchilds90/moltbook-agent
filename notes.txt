@@ -1,0 +1,7 @@
+
+source ~/.bashrc
+
+export CGO_ENABLED=0
+
+go run . >> log/heartbeat.log 2>&1
+cat log/heartbeat.log

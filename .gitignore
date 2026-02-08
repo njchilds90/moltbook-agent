@@ -1,0 +1,4 @@
+log/
+moltbook-agent
+*.bak
+*.lock
